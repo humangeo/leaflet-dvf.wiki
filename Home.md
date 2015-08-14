@@ -1,5 +1,5 @@
 The Leaflet DVF is an extension to the [Leaflet](http://www.leafletjs.com) JavaScript mapping library.
-The primary goal of the framework is to simplify data visualization and thematic mapping.  When building geospatial data visualizations, you're often faced with messy data or data that need to be further processed in order to turn them into something meaningful.  This library is an attempt to take away some of the common frustrations and redundant code you find yourself writing, all the while increasing the number of tools and techniques at your disposal.
+The primary goal of the framework is to simplify data visualization and thematic mapping.  When building geospatial data visualizations, you're often faced with messy data or data that need to be further processed in order to turn them into something mappable and meaningful - it's not always rainbows and GeoJSON.  This library is an attempt to take away some of the common frustrations and redundant code you find yourself writing, all the while standardizing the way you interact with data and increasing the number of tools and techniques at your disposal, so you can focus on making a whiz-bang visualization instead of just getting your data on a map.
 
 It includes:
 
@@ -43,7 +43,7 @@ Polygons are indexed via a state or country code and lookups are created to map 
 Automatic legend generation and a simple legend control.
 To generate a legend, just call getLegend on any DataLayer, or use the provided legend control and the legend will be displayed automatically.
 
-Support for gradient fills and drop shadows, text on Path-based items (e.g. markers, polylines, polygons, etc.), and more.
+Support for gradient fills and drop shadows, text on Path-based items (e.g. markers, polylines, polygons, etc.), animation and more.
 
 Callouts for annotating map data.  Use the L.Callout class to add individual callouts to your map.  See the [Markers](http://humangeo.github.com/leaflet-dvf/examples/html/markers.html) example for an illustration of callouts.
 
