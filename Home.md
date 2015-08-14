@@ -1,5 +1,5 @@
 The Leaflet DVF is an extension to the [Leaflet](http://www.leafletjs.com) JavaScript mapping library.
-The primary goal of the framework is to simplify data visualization and thematic mapping.
+The primary goal of the framework is to simplify data visualization and thematic mapping.  When building geospatial data visualizations, you're often faced with messy data or data that need to be further processed in order to turn them into something meaningful.  This library is an attempt to take away some of the common frustrations and redundant code you find yourself writing, all the while increasing the number of tools and techniques at your disposal.
 
 It includes:
 
