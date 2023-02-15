@@ -3,7 +3,7 @@ The primary goal of the framework is to simplify data visualization and thematic
 
 It includes:
 
-New marker types (see the markers [example](http://humangeo.github.com/leaflet-dvf/examples/html/markers.html)):
+New marker types (see the markers [example](http://humangeo.github.io/leaflet-dvf/examples/html/markers.html#)):
 
 * [MapMarker](http://humangeo.github.io/leaflet-dvf/wiki/6.-Markers#lmapmarker) - create an SVG-based map marker similar to Leaflet's image-based marker, but fully customizable via L.Path style properties
 * [RegularPolygonMarker](http://humangeo.github.io/leaflet-dvf/wiki/6.-Markers#lregularpolygonmarker) - create N-sided shapes like triangles, squares, hexagons, etc.
