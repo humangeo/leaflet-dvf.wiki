@@ -5,10 +5,10 @@ It includes:
 
 New marker types (see the markers [example](http://humangeo.github.com/leaflet-dvf/examples/html/markers.html)):
 
-* [MapMarker](https://github.com/humangeo/leaflet-dvf/wiki/6.-Markers#lmapmarker) - create an SVG-based map marker similar to Leaflet's image-based marker, but fully customizable via L.Path style properties
-* [RegularPolygonMarker](https://github.com/humangeo/leaflet-dvf/wiki/6.-Markers#lregularpolygonmarker) - create N-sided shapes like triangles, squares, hexagons, etc.
-* [StarMarker](https://github.com/humangeo/leaflet-dvf/wiki/6.-Markers#lstarmarker) - create stars with N points
-* [ChartMarkers](https://github.com/humangeo/leaflet-dvf/wiki/6.-Markers#chartmarkers) - useful for displaying multiple data properties at each location:
+* [MapMarker](http://humangeo.github.io/leaflet-dvf/wiki/6.-Markers#lmapmarker) - create an SVG-based map marker similar to Leaflet's image-based marker, but fully customizable via L.Path style properties
+* [RegularPolygonMarker](http://humangeo.github.io/leaflet-dvf/wiki/6.-Markers#lregularpolygonmarker) - create N-sided shapes like triangles, squares, hexagons, etc.
+* [StarMarker](http://humangeo.github.io/leaflet-dvf/wiki/6.-Markers#lstarmarker) - create stars with N points
+* [ChartMarkers](http://humangeo.github.io/leaflet-dvf/wiki/6.-Markers#chartmarkers) - useful for displaying multiple data properties at each location:
 	* BarChartMarker
 	* PieChartMarker
 	* RadialBarChartMarker
@@ -19,22 +19,22 @@ New marker types (see the markers [example](http://humangeo.github.com/leaflet-d
 
 Functions for easily mapping data properties to Leaflet style values:
 
-* [LinearFunction](https://github.com/humangeo/leaflet-dvf/wiki/5.-Utility-Functions#llinearfunction)
-* [Color functions](https://github.com/humangeo/leaflet-dvf/wiki/5.-Utility-Functions#color-functions):
+* [LinearFunction](http://humangeo.github.io/leaflet-dvf/wiki/5.-Utility-Functions#llinearfunction)
+* [Color functions](http://humangeo.github.io/leaflet-dvf/wiki/5.-Utility-Functions#color-functions):
 	* HSLHueFunction - vary the output hue based on a data property
 	* HSLSaturationFunction - vary the output saturation based on a data property
 	* HSLLuminosityFunction - vary the output lightness/luminosity based on a data property
 	* Various RGB functions
 	* Built-in support for [Colorbrewer](http://colorbrewer2.org) color scales
-* [PiecewiseFunction](https://github.com/humangeo/leaflet-dvf/wiki/5.-Utility-Functions#lpiecewisefunction) - use multiple LinearFunction classes in sequence (e.g. vary a color from white to yellow, yellow to red)
-* [CustomColorFunction](https://github.com/humangeo/leaflet-dvf/wiki/5.-Utility-Functions#lcustomcolorfunction) - specify the specific color scale to use.  Use L.ColorBrewer to specify Colorbrewer scales.
+* [PiecewiseFunction](http://humangeo.github.io/leaflet-dvf/wiki/5.-Utility-Functions#lpiecewisefunction) - use multiple LinearFunction classes in sequence (e.g. vary a color from white to yellow, yellow to red)
+* [CustomColorFunction](http://humangeo.github.io/leaflet-dvf/wiki/5.-Utility-Functions#lcustomcolorfunction) - specify the specific color scale to use.  Use L.ColorBrewer to specify Colorbrewer scales.
 
 New layer types that simplify reading and visualizing any JSON-based data structure:
 
-* [DataLayer](https://github.com/humangeo/leaflet-dvf/wiki/8.-Datalayers#ldatalayer)
-* [ChartDataLayer](https://github.com/humangeo/leaflet-dvf/wiki/8.-Datalayers#chartdatalayers) and corresponding DataLayer instances for various chart types
-* [ChoroplethDataLayer](https://github.com/humangeo/leaflet-dvf/wiki/8.-Datalayers#lchoroplethdatalayer)
-* [Others](https://github.com/humangeo/leaflet-dvf/wiki/8.-Datalayers#lmarkerdatalayer)
+* [DataLayer](http://humangeo.github.io/leaflet-dvf/wiki/8.-Datalayers#ldatalayer)
+* [ChartDataLayer](http://humangeo.github.io/leaflet-dvf/wiki/8.-Datalayers#chartdatalayers) and corresponding DataLayer instances for various chart types
+* [ChoroplethDataLayer](http://humangeo.github.io/leaflet-dvf/wiki/8.-Datalayers#lchoroplethdatalayer)
+* [Others](http://humangeo.github.io/leaflet-dvf/wiki/8.-Datalayers#lmarkerdatalayer)
 
 GeoJSON polygons for countries and US states to support Choropleth mapping.  Countries are generated from:  https://github.com/johan/world.geo.json.
 Just include these JavaScript files if you plan to build a country or US state choropleth.
@@ -49,7 +49,7 @@ Callouts for annotating map data.  Use the L.Callout class to add individual cal
 
 ## Usage
 
-Download the latest dev version [here](https://github.com/humangeo/leaflet-dvf/archive/master.zip) or include files available on CDN JS [here](https://cdnjs.com/libraries/leaflet-dvf)
+Download the latest dev version [here](http://humangeo.github.io/leaflet-dvf/archive/master.zip) or include files available on CDN JS [here](https://cdnjs.com/libraries/leaflet-dvf)
 
 *NOTE:  The dist folder includes a minified version of the full framework as well as a minified version of the code required to use the new markers*
 
